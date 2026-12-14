@@ -1,0 +1,63 @@
+# --- Environment & Sensitive Credentials (KRA eTIMS / Daraja M-Pesa / DB) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.crt
+cmc_keys/
+
+# --- Python & FastAPI Backend ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Next.js, Node & pnpm Frontend ---
+node_modules/
+.next/
+out/
+.pnpm-store/
+pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.vercel/
+.netlify/
+next-env.d.ts
+*.tsbuildinfo
+
+# --- Local Databases, Logs & Generated Artifacts ---
+*.sqlite
+*.sqlite3
+*.db
+*.log
+logs/
+tmp/
+temp/
+generated_invoices/
+*.pdf
+
+# --- OS & Editor Files ---
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
