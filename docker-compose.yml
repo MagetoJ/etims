@@ -1,0 +1,23 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: etims_ai_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: etims_admin
+      POSTGRES_PASSWORD: etims_dev_password
+      POSTGRES_DB: etims_gateway
+    ports:
+      - "5433:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7-alpine
+    container_name: etims_ai_redis
+    restart: unless-stopped
+    ports:
+      - "6380:6379"
+
+volumes:
+  pg_data:
